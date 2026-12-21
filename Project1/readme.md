@@ -123,8 +123,6 @@ By the end of this project, you will have hands-on experience with:
 
 A working **Serverless Recipe Cookbook Web Application** hosted on Microsoft Azure!
 
-You'll have built your first full-stack cloud application without managing traditional servers, while gaining practical experience with three essential Azure services.
-
 ---
 
 **Happy Cloud Building! ☁️**
