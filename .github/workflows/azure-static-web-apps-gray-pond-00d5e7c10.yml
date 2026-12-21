@@ -18,6 +18,8 @@ jobs:
        id-token: write
        contents: read
     steps:
+      - name: Configure Git for SHA-256 repositories
+        run: git config --global init.defaultObjectFormat sha256
       - uses: actions/checkout@v4
         with:
           ref: Azure
