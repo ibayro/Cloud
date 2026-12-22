@@ -59,6 +59,6 @@
 ## 🏆 Certifications
 
 - Software Testing Fundamentals
-- CELPIP LIP Official Score Report — CLB 9 (English proficiency)
+- CELPIP Official Score Report — CLB 9 (English proficiency)
 - Overview of Global Quality Management System
 - Preventing Workplace Harassment — Fundamentals (CPE/CLE)
