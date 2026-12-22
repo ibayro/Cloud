@@ -122,7 +122,11 @@ By the end of this project, you will have hands-on experience with:
 ## 🌟 Final Result
 
 A working **Serverless Recipe Cookbook Web Application** hosted on Microsoft Azure!
+## Project Demo
 
+[![Recipe Cookbook Demo](https://github.com/user-attachments/assets/30135d7c-1a9c-4a08-8236-6a158d3a8551)
+
+Click the preview to watch the project demonstration.
 ---
 
 **Happy Cloud Building! ☁️**
